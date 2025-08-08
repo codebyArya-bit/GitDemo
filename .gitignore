@@ -3,3 +3,6 @@
 
 #Ignore logs directory
 logs/
+
+# Backup files 
+*.orig
